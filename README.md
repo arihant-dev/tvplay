@@ -93,3 +93,5 @@ go tool cover -func=coverage.out
 ## License
 
 MIT
+
+By [Arihant Jain](https://arihant-jain.me)
